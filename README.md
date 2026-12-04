@@ -12,6 +12,12 @@ Surf fin design software by Flow Lab, for invited testers.
 
 If Windows says *"Smart App Control blocked an app"*, the beta program is not signed yet (coming soon). Email PK before changing anything: on many PCs, switching Smart App Control off can't be undone without reinstalling Windows (the Off option says so on your screen).
 
+## Get started (Mac with an Apple chip: M1 or newer)
+1. Download **[FlowLabFin-beta-0.1.6-mac.zip](https://github.com/Flowlab-fin/fin-beta/raw/main/FlowLabFin-beta-0.1.6-mac.zip)**. If your Mac doesn't unzip it by itself, double-click it in Downloads.
+2. Drag **FlowLabFin** into your **Applications** folder, then double-click it there. The first time, your Mac asks if you're sure you want to open an app from the internet: click **Open**. (The app is signed by Flow Lab and checked by Apple.)
+3. Type your email and click **Check**. Click **Ask PK for access**: it sends PK your email and your Mac's code. When PK has added you, click **Check** again.
+4. It opens in its own Chrome or Edge window if you have either (best), otherwise in Safari. On a Mac, **Cmd** does what Ctrl does on Windows. Press **Cmd+Q** to close the app completely.
+
 ## How to use it
 Read the manual: https://claude.ai/artifact/WdFcY5RPJjzDkULwcYTGzY
 
