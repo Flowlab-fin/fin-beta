@@ -3,8 +3,10 @@
     "open": true,
     "message": "",
     "latest": "0.1.3",
-    "licences": {},
-    "issued": "2026-11-10"
+    "licences": {
+      "f7fc46b292b829fb36c4249c1411a8285d1ee9dd4790de4ae216754a5d1da177": "2027-01-21"
+    },
+    "issued": "2026-12-22"
   },
-  "signature": "cRSL0S99hxFCJorCOWvDn3lnTTfzrZw9LQcjdnLvj1cduEYjHdkw6IAsdC7Vqgdk1xHuvuISl5TlCRfgS2XQAOi9yOCJ6aUm17IswKTvLd06QfmMMDakF+nkorAkvn5VTyPILekE/XBHS2xgWjrDCfkl/EGg8lzhlnV7cO26OTMpCid2W2p0NgaxwyCHeXjgMoVdT+S74c3diZ8RVLoy1gLuGsOgKBX9zz9JWpOQJR+0VYMVSITU9wGMjAdy633Pmg7wBwVj2AvDyCatlIRzsx526NRNJbyUa8R4RMNBXX88+o/oBbJqcghTAHablyCAPQmjzfSV83IMJJsbw7kLAbWOvsNPnMAAR2d4J1CQjEnAFKSEn51VGxFmM8iLnihvlDqNfF6h7ZOZGlbBTPpyPGErysZ7eHu774+XQYhJXC40y4x/n9s9KxX+9/2gw3mheEApufxkYzKcPdzdDqPmPfKdr4JJYAw33Uz6GB7lli3+h6cjFf4xm4O/JhXNtK36"
+  "signature": "Oc0iUm/ic7VHS+XJ8PbWjOpj8vUtbTvHb4HiRXFiy5uCTLwnEsoMiEz5Ayiee0J0fsZNHE9GN4QiUqvGWOmJVvHAKc8tqQJjlHJx4ALXU11Muvk/OpwXXQMhn3H+uXW5qzOueAobmXsWitVOmq6leXqby17tCGYcP1kRNtEGgEfdEJJdONqnjw/h4WlJs7Uvn33TCp+5e+uC+HgoL9GAZmkpeMzzhbRggrUxBJEG1A0TaU2RP1QefSK14wBsTGDf2XbuOZ7k9i2J8EQIerhAuSGoFQ8kNbaYvveo0JWrfV7VqvS8tRy77UjtkQ7VymzpalE5Skji5OH/i8wf0a540obBj4kma8BCPIlXi6UGwnnwXprV24m1iIAzrjPMRBPsIrocTW4SSSHopMl5lwwKzplgRkFl5OCG8Y4pNFOHbYd6ltHU42uI0RAF0IoFtOD5sBAHXYaXuSDPDuZx2n+r2ExArouoYpp27jdoTXW5s8PhTswePIELtVKWLPgwpLw2"
 }
